@@ -272,7 +272,7 @@
                 <div class="glass-card cert-card">
                     <h3>{{ cert.name }}</h3>
                     <p class="cert-meta">
-                        {% if cert.issuer %}{{ cert.issuer }}{% endif %}{% if cert.issuer and (cert.date or cert.status) %} · {% endif %}{% if cert.status and cert.status != "Completed" %}<span class="badge cert-status">{{ cert.status }}</span>{% else %}{{ cert.date or "Completed" }}{% endif %}
+                        {% if cert.issuer %}{{ cert.issuer }}{% endif %}{% if cert.issuer and (cert.date or cert.status) %} · {% endif %}{% if cert.status and cert.status != "Completed" %}<span class="badge cert-status">{{ cert.status }}</span>{% else %}{{ cert.date or "Completed" }}{% endif %}{% if cert.credential_url %} · <a href="{{ cert.credential_url }}" target="_blank" rel="noopener">Verify on Credly</a>{% endif %}
                     </p>
                     {% if cert.bullets %}
                     <ul>
