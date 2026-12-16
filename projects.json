@@ -101,6 +101,10 @@
         {
           "html": "Reduced model deployment errors by <strong>30%</strong> across AWS and Azure environments by establishing automated, phased regression and UAT testing frameworks in PyTest.",
           "resume_role": "ds"
+        },
+        {
+          "html": "Led peer code and design reviews and mentored teammates on testing and object-oriented design, in Agile sprints tracked in Jira and Confluence.",
+          "resume_role": "de"
         }
       ],
       "employment_type": "Contract"
@@ -253,7 +257,7 @@
           "resume_role": "de"
         },
         {
-          "html": "Documented data definitions, data dictionary assets, and reporting workflows for business stakeholders.",
+          "html": "Documented data definitions, data dictionary assets, and reporting workflows in Confluence for business stakeholders.",
           "resume_role": "de"
         }
       ],
@@ -1487,15 +1491,26 @@
     {
       "degree": "Master of Science, IT",
       "institution": "Arizona State University (ASU)",
-      "date": "Aug 2022 – Jul 2024 | GPA: 4.0/4.0"
+      "date": "Aug 2022 – May 2024 | GPA: 4.0/4.0"
     },
     {
       "degree": "Bachelor of Technology, Computer Eng.",
       "institution": "Institute of Advanced Research",
-      "date": "Aug 2017 – Jul 2021 | GPA: 7.8/10"
+      "date": "Aug 2017 – Jun 2021 | GPA: 7.8/10"
     }
   ],
   "certifications": [
+    {
+      "name": "Forward Program",
+      "issuer": "McKinsey.org",
+      "status": "Completed",
+      "date": "Dec 2026",
+      "bullets": [
+        "Completed McKinsey.org's 10-week Forward program: Problem Solving, Communicating for Impact, Adaptability & Resilience, Relationships & Well-being, and Digital & AI Essentials.",
+        "Solved the Hustleton city traffic case: a SMART problem statement (cut the average rush-hour commute from 60 to 30 minutes within 5 years), a three-branch issue tree, and two priority issues chosen on an impact–feasibility matrix.",
+        "Applied a hypothesis-first approach: frame the question and the test before the analysis."
+      ]
+    },
     {
       "name": "Tableau Business Intelligence Analyst Professional Certificate",
       "issuer": "Tableau Learning Partner on Coursera",
@@ -1594,6 +1609,13 @@
         "Includes generating workforce reports from HRIS data, data cleansing and validation, and designing a people-analytics data pipeline.",
         "Covers scoping stakeholder requests and presenting data-based recommendations tied to business objectives."
       ]
+    },
+    {
+      "name": "Google Data Analytics Professional Certificate",
+      "issuer": "Google on Coursera",
+      "status": "In progress",
+      "date": null,
+      "bullets": []
     },
     {
       "name": "Greenhouse Training Resources",
