@@ -1,7 +1,7 @@
 {
   "stats": [
     {
-      "number": "3300",
+      "number": "3400",
       "suffix": "+",
       "label": "Public Git commits"
     },
@@ -515,7 +515,7 @@
       "github_url": "https://github.com/Deshraj-Jogiya/AI-Model-Observability-Auditing",
       "bullets": [
         {
-          "html": "MLOps Drift Monitoring: Audits a deployed classifier's inputs with daily Kolmogorov-Smirnov (KS) tests and Population Stability Index (PSI); on the simulated drift the KS alert fires on day 40, when accuracy has fallen only 5 points, without needing outcome labels (accuracy ends 33.9 points below baseline).",
+          "html": "MLOps Drift Monitoring: Audits a deployed classifier's inputs with daily Kolmogorov-Smirnov (KS) tests and Population Stability Index (PSI); on the simulated drift the KS alert fires on day 40, when accuracy has fallen 6.7 points, without needing outcome labels (accuracy ends 33.9 points below baseline).",
           "resume_role": "ds"
         },
         {
@@ -1520,6 +1520,7 @@
       "bullets": [
         "Built interactive visualizations, dashboards, and data stories in Tableau, including heat maps, tree maps, dual-axis charts, small multiples, and geospatial maps.",
         "Prepared and combined data from multiple tables and sources, then ran exploratory analysis with descriptive statistics, correlation, and regression in Tableau.",
+        "Completed the certificate's dedicated business analysis process course and submitted its project: problem framing, requirements discovery, a business requirements document, a visual process model and KPI definition before any dashboard was built.",
         "Created a business requirements document and a visual process model, defined KPIs, and studied data quality, governance, warehouses, and ETL."
       ]
     },
