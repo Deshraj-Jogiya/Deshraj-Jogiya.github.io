@@ -70,10 +70,19 @@
     "scikit-learn": ["scikit-learn", "sklearn"], "CI/CD": ["ci/cd", "ci / cd", "continuous integration"],
     "Machine Learning": ["machine learning"], "A/B testing": ["a/b testing", "a/b tests", "experimentation"],
     "Statistics": ["statistics", "statistical"], "Excel": ["excel", "spreadsheets"], "REST APIs": ["rest api", "rest apis", "restful"],
-    "Data modeling": ["data modeling", "data modelling", "dimensional model"], "ETL": ["etl", "elt"],
+    "Data modeling": ["data modeling", "data modelling", "dimensional model", "dimensional data model", "star schema",
+                      "fact table", "dimension and fact", "fact and dimension"], "ETL": ["etl", "elt"],
     "Spark": ["spark", "pyspark"], "Airflow": ["airflow"], "dbt": ["dbt"], "C++": ["c++"], "C#": ["c#"],
-    "Go": ["golang"], "Data visualization": ["data visualization", "data visualisation", "dashboards", "dashboard"]
+    "Go": ["golang"], "Data visualization": ["data visualization", "data visualisation", "dashboards", "dashboard"],
+    "Causal inference": ["causal inference", "causal analysis"], "NoSQL": ["nosql"]
   };
+
+  // Work that proves a term the profile words differently (an A/B test is causal inference; MongoDB is NoSQL). Matched in the
+  // profile only, never in the posting, so a posting must still name the term itself. Same patterns as resume_ats.py.
+  var CAUSAL_EVIDENCE = "causal|a/b test|hypothesis test|z-test|control group|treatment (?:arm|group|efficacy)|log-rank|" +
+    "difference[- ]in[- ]differences|propensity|uplift|counterfactual";
+  var NOSQL_EVIDENCE = "nosql|mongodb|dynamodb|cassandra|redis|firestore|cosmos ?db|couchbase|hbase|neo4j|elasticsearch";
+  var IMPLIED_BY = { "Causal inference": new RegExp(CAUSAL_EVIDENCE, "i"), "NoSQL": new RegExp(NOSQL_EVIDENCE, "i") };
 
   var VOCABULARY = [
     "Python", "SQL", "Java", "Scala", "R", "C++", "C#", "Go", "Rust", "JavaScript", "TypeScript", "Node.js", "React",
@@ -86,7 +95,8 @@
     "Tableau", "Power BI", "Looker", "Excel", "SSIS", "SSRS", "Data visualization", "Statistics", "A/B testing",
     "pandas", "NumPy", "scikit-learn", "TensorFlow", "PyTorch", "Keras", "XGBoost", "MLflow", "Hugging Face",
     "LangChain", "Machine Learning", "NLP", "Computer Vision", "LLM", "RAG",
-    "REST APIs", "GraphQL", "Microservices", "Data modeling", "ETL", "Great Expectations", "ArcGIS"
+    "REST APIs", "GraphQL", "Microservices", "Data modeling", "ETL", "Great Expectations", "ArcGIS",
+    "Causal inference", "NoSQL"
   ];
 
   var EQUIVALENT_GROUPS = [
@@ -153,8 +163,10 @@
   }
 
   function findEvidence(term, sources) {
+    var implied = IMPLIED_BY[term];
     for (var i = 0; i < sources.length; i++) {
-      if (mentions(term, sources[i][1].toLowerCase(), sources[i][1])) return sources[i][0];
+      var text = sources[i][1];
+      if (mentions(term, text.toLowerCase(), text) || (implied && implied.test(text))) return sources[i][0];
     }
     return null;
   }

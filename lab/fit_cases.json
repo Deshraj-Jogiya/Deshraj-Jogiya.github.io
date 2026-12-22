@@ -25,7 +25,8 @@
      "Cut real-time vector synchronization latency by 65% by restructuring Supabase data sync layers with PostgreSQL row-level security fixes.",
      "Shortened data synchronization latency by 65% by architecting Core Java, Spring Boot, and Python backend microservices and RESTful APIs.",
      "Built accessible React JS UI components on Spring Boot backend services and ran peer code reviews for object-oriented design.",
-     "Reduced model deployment errors by 30% across AWS and Azure environments by establishing automated, phased regression and UAT testing frameworks in PyTest."
+     "Reduced model deployment errors by 30% across AWS and Azure environments by establishing automated, phased regression and UAT testing frameworks in PyTest.",
+     "Led peer code and design reviews and mentored teammates on testing and object-oriented design, in Agile sprints tracked in Jira and Confluence."
     ]
    },
    {
@@ -73,7 +74,7 @@
      "Engineered SQL queries and Tableau executive dashboards, contributing to a 12% increase in customer acquisition.",
      "Conducted weekly data integrity audits across relational database tables, eliminating duplicate records and ensuring 100% data quality control.",
      "Designed relational database schemas and indexed foreign keys in PostgreSQL to accelerate analytics query performance.",
-     "Documented data definitions, data dictionary assets, and reporting workflows for business stakeholders."
+     "Documented data definitions, data dictionary assets, and reporting workflows in Confluence for business stakeholders."
     ]
    }
   ],
@@ -627,6 +628,7 @@
    ]
   },
   "certifications": [
+   "Forward Program",
    "Tableau Business Intelligence Analyst Professional Certificate",
    "ElevateMe Bootcamp Data Analytics Certificate of Completion",
    "IBM Data Analyst Professional Certificate",
@@ -636,6 +638,7 @@
    "HRCI Human Resource Associate Professional Certificate",
    "Accenture North America - Data Analytics and Visualization Job Simulation",
    "People Analytics with AI Specialization",
+   "Google Data Analytics Professional Certificate",
    "Greenhouse Training Resources"
   ]
  },
@@ -740,7 +743,7 @@
       },
       {
        "term": "Data modeling",
-       "evidence": "Project: Job Search dbt Warehouse",
+       "evidence": "Data Analyst / Data Engineer at Zifatech Solutions LLC",
        "required": true
       }
      ],
@@ -1055,7 +1058,7 @@
       },
       {
        "term": "Data modeling",
-       "evidence": "Project: Job Search dbt Warehouse",
+       "evidence": "Data Analyst / Data Engineer at Zifatech Solutions LLC",
        "required": true
       },
       {
