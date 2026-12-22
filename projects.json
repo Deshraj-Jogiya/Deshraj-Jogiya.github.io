@@ -268,7 +268,7 @@
     {
       "badge": "AI & Process Automation",
       "name": "Job Search CRM & AI Application Tailoring Center",
-      "desc": "Deployed job-search platform (FastAPI, PostgreSQL, Oracle Cloud VM) with LLM resume tailoring checked by a non-LLM guardrail, a ReAct research agent, a Chrome extension that fills applications on 7 applicant-tracking systems, and 1,100+ automated tests.",
+      "desc": "Deployed job-search platform (FastAPI, PostgreSQL, Oracle Cloud VM) with LLM resume tailoring checked by a non-LLM guardrail, a ReAct research agent, a Chrome extension that fills applications on 7 applicant-tracking systems, and 1,600+ automated tests.",
       "category": "data-engineering machine-learning",
       "tags": [
         "Python",
@@ -305,7 +305,7 @@
           "resume_role": "ds"
         },
         {
-          "html": "Tested and Operated in Production: <strong>1,100+</strong> pytest tests in a GitHub Actions CI pipeline; traced a database egress-quota breach to a dedup query fetching full job descriptions, and removed a ~90-second deploy outage caused by a blocking scheduler shutdown.",
+          "html": "Tested and Operated in Production: <strong>1,600+</strong> pytest tests in a GitHub Actions CI pipeline; traced a database egress-quota breach to a dedup query fetching full job descriptions, and removed a ~90-second deploy outage caused by a blocking scheduler shutdown.",
           "resume_role": "de"
         }
       ],
@@ -1630,7 +1630,7 @@
       ]
     }
   ],
-  "summary": "Data engineer and machine learning engineer (MS Information Technology, ASU, 4.0 GPA) who builds data pipelines, warehouses, and AI systems that run in production. Accelerated multi-source ingestion 60% on AWS and held a 98%+ data reliability standard in Snowflake at Zifatech; raised candidate-matching accuracy 25% with GPT-4o mini at Technoid. Runs a deployed AI platform with a guardrail on every generated claim, a daily spend cap, and 1,100+ automated tests.",
+  "summary": "Data engineer and machine learning engineer (MS Information Technology, ASU, 4.0 GPA) who builds data pipelines, warehouses, and AI systems that run in production. Accelerated multi-source ingestion 60% on AWS and held a 98%+ data reliability standard in Snowflake at Zifatech; raised candidate-matching accuracy 25% with GPT-4o mini at Technoid. Runs a deployed AI platform with a guardrail on every generated claim, a daily spend cap, and 1,600+ automated tests.",
   "title": "Data Engineer & Machine Learning Engineer",
   "testimonials_source": "https://www.linkedin.com/in/deshrajjogiya/details/recommendations/",
   "testimonials": [

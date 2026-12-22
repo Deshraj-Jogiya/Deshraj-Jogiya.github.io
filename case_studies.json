@@ -34,7 +34,7 @@
       ]
     ],
     "reliability": [
-      "1,100+ pytest tests in GitHub Actions on every push",
+      "1,600+ pytest tests in GitHub Actions on every push",
       "Alembic migrations applied to PostgreSQL in production, with a test that the same chain runs on the demo's SQLite",
       "Encrypted daily backups, a health-check watchdog that restarts a hung service, and external uptime monitoring",
       "Row-level security on every table, with a regression test that fails if a new table ships without it"
