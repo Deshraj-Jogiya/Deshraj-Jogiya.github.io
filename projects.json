@@ -1602,6 +1602,28 @@
       ]
     },
     {
+      "name": "Microsoft Azure Databricks Data Engineer (DP-750) Professional Certificate",
+      "issuer": "Microsoft on Coursera",
+      "status": "In progress",
+      "date": null,
+      "bullets": [
+        "Covers Azure Databricks data engineering with SQL, Python, PySpark and Delta Lake: data modeling, ingestion, transformation and Unity Catalog governance.",
+        "Covers building and orchestrating medallion pipelines with data quality checks, tuning workloads, and deploying them with Git and CI/CD.",
+        "Program content is aligned with Microsoft's DP-750 exam, Implementing Data Engineering Solutions Using Azure Databricks."
+      ]
+    },
+    {
+      "name": "DeepLearning.AI Data Engineering Professional Certificate",
+      "issuer": "DeepLearning.AI and AWS on Coursera",
+      "status": "In progress",
+      "date": null,
+      "bullets": [
+        "Covers the data engineering lifecycle on AWS: source systems, batch and streaming ingestion, storage, transformation and serving data for analytics and machine learning.",
+        "Covers data lake and lakehouse architecture, data modeling, and how storage choices affect query performance and cost.",
+        "Covers orchestrating and monitoring pipelines with infrastructure as code, and comparing Pandas with Spark for distributed processing."
+      ]
+    },
+    {
       "name": "People Analytics with AI Specialization",
       "issuer": "Coursera",
       "status": "In progress",
