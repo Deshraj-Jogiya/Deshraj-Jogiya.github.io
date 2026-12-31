@@ -1619,7 +1619,7 @@
       "date": null,
       "bullets": [
         "Covers the data engineering lifecycle on AWS: source systems, batch and streaming ingestion, storage, transformation and serving data for analytics and machine learning.",
-        "Covers data lake and lakehouse architecture, data modeling, and how storage choices affect query performance and cost.",
+        "Covers data lake and lakehouse architecture, Amazon Redshift as a cloud data warehouse, data modeling, and how storage choices affect query performance and cost.",
         "Covers orchestrating and monitoring pipelines with infrastructure as code, and comparing Pandas with Spark for distributed processing."
       ]
     },
